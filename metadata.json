@@ -1,0 +1,7 @@
+{
+  "name": "Copy of St George’s Cathedral Chancel Organ Appeal",
+  "description": "An interactive 3D Christmas experience supporting the Chancel Organ Fundraising Appeal at St George’s Cathedral.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
